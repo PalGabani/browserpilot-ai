@@ -8,3 +8,5 @@ dist/
 *.log
 test-results/
 playwright-report/
+backend/data/
+.pytest_cache/
